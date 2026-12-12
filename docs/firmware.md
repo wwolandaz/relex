@@ -1,11 +1,16 @@
 # Firmware setup
 
-Import a folder or ZIP with the VST3 editor. Relex checks the size and CRC32 of each image. Source filenames and archive subfolders can vary. Relex copies each complete set to the user firmware folder.
+Select a model in Relex. If the firmware is missing, use the import button in the plug-in window.
+
+- **Relex 1.0.33 on macOS** — Open the AU or VST3 editor and choose **Load ROMs…**. Select a ZIP or a folder. Both formats use the same firmware directory.
+- **Relex 1.0.32 on Windows** — Open the VST3 editor and choose **Load ROM ZIP** or **Load ROM Folder**.
+
+Relex checks the size and CRC32 of each image. Source filenames and archive subfolders can vary. Relex copies each complete set to the user firmware folder. If the VST3 factory list is still empty after an import, quit and reopen the DAW.
 
 - macOS: `~/Library/Application Support/Relex/Firmware`
 - Windows: `%APPDATA%\Relex\Firmware`
 
-For manual setup, create the subfolder shown under each set and use the canonical filenames from the table. The macOS Audio Unit reads the same directory. Install one complete revision for the 224XL and select the matching PCM70 revision if you have V2 or V3 firmware.
+For manual setup, create the subfolder shown under each set and use the canonical filenames from the table. Install one complete revision for the 224XL and select the matching PCM70 revision if you have V2 or V3 firmware.
 
 The PCM70 MRC images are optional. Use **Front Panel** mode with the instrument ROMs alone. The 480L uses the four Host ROMs listed below.
 
