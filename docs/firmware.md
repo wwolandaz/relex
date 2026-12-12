@@ -2,13 +2,13 @@
 
 Select a model in Relex. If the firmware is missing, use the import button in the plug-in window.
 
-- **Relex 1.0.33 on macOS** — Open the AU or VST3 editor and choose **Load ROMs…**. Select a ZIP or a folder. Both formats use the same firmware directory.
-- **Relex 1.0.32 on Windows** — Open the VST3 editor and choose **Load ROM ZIP** or **Load ROM Folder**.
+- On macOS, choose **Import ROMs…** in the AU or VST3 editor. Select a ZIP or a folder and confirm access if macOS asks. Both formats use the same firmware directory.
+- On Windows, choose **Load ROM ZIP…** or **Load ROM Folder…** in the VST3 editor.
 
 Relex checks the size and CRC32 of each image. Source filenames and archive subfolders can vary. Relex copies each complete set to the user firmware folder. If the VST3 factory list is still empty after an import, quit and reopen the DAW.
 
-- macOS: `~/Library/Application Support/Relex/Firmware`
-- Windows: `%APPDATA%\Relex\Firmware`
+- macOS uses `~/Library/Application Support/Relex/Firmware`
+- Windows uses `%APPDATA%\Relex\Firmware`
 
 For manual setup, create the subfolder shown under each set and use the canonical filenames from the table. Install one complete revision for the 224XL and select the matching PCM70 revision if you have V2 or V3 firmware.
 
@@ -87,7 +87,7 @@ Place under `PCM60/`.
 | --- | ---: | --- |
 | `ROM1.bin` | 4096 | `7136B995` |
 | `ROM2.bin` | 4096 | `01CF3793` |
-| `ROM3.bin` | 4096 | `8F886A8` |
+| `ROM3.bin` | 4096 | `08F886A8` |
 | `ROM4.bin` | 4096 | `E52FE347` |
 
 ## Model 200 v1.3 ROMs (ROM 1 to 5)
