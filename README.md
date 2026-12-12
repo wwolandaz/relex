@@ -4,7 +4,7 @@ Relex is an audio plug-in for five classic digital effects processors. Choose 22
 
 ## Download
 
-- **macOS 11 or later, Apple Silicon and Intel**. [Relex 1.0.33 for AU and VST3](https://github.com/wwolandaz/relex/releases/download/v1.0.33/Relex-1.0.33-macOS-AU-VST3.pkg?download=1)
+- **macOS 11 or later, Apple Silicon and Intel**. [Relex 1.0.35 for AU and VST3](https://github.com/wwolandaz/relex/releases/download/v1.0.35/Relex-1.0.35-macOS-AU-VST3.pkg?download=1)
 - **Windows x64**. [Relex 1.0.32 for VST3](https://github.com/wwolandaz/relex/releases/download/v1.0.32/Relex-1.0.32-Windows-x64-VST3-Setup.exe)
 
 The macOS installer is signed with Developer ID and notarized by Apple. Windows setup and ZIP import were tested under Wine.
