@@ -4,10 +4,12 @@ Relex brings five classic digital effects processors into one plug-in. Select 22
 
 ## Download Relex 1.1.0
 
-| Platform | Plug-in formats | Installer |
+| Platform | Plug-in formats | Download |
 | --- | --- | --- |
 | macOS 11 or later, Apple Silicon and Intel | AU and VST3 | [Download for macOS (.pkg)](https://github.com/wwolandaz/relex/releases/download/v1.1.0/Relex-1.1.0-macOS-AU-VST3.pkg) |
-| Windows x64 | VST3 | [Download for Windows (.exe)](https://github.com/wwolandaz/relex/releases/download/v1.1.0/Relex-1.1.0-Windows-x64-VST3-Setup.exe) |
+| Windows x64 | VST3 | [ZIP](https://github.com/wwolandaz/relex/releases/download/v1.1.0/Relex-1.1.0-Windows-x64-VST3.zip) · [Installer (.exe)](https://github.com/wwolandaz/relex/releases/download/v1.1.0/Relex-1.1.0-Windows-x64-VST3-Setup.exe) |
+
+**Windows ZIP** — Close your DAW, extract the archive and copy the entire `Relex.vst3` folder to `C:\Program Files\Common Files\VST3\`. Reopen your DAW and rescan VST3 plug-ins if needed.
 
 The macOS installer is signed with Developer ID and notarized by Apple. The Windows installer is unsigned. [Release notes and SHA-256 checksums](https://github.com/wwolandaz/relex/releases/tag/v1.1.0)
 
