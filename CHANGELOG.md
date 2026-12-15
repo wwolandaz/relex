@@ -1,5 +1,28 @@
 # Relex changelog
 
+## 1.3.3 · 2026-12-15
+
+Changes since [1.1.0](https://github.com/wwolandaz/relex/releases/tag/v1.1.0) for AU and VST3.
+
+### Model 300
+
+- Added the 300 with **150 factory setups** on V3.5L firmware. Choose from 100 Single programs, 25 Dual Mono setups and 25 Cascade setups.
+- In Dual Mono and Cascade, choose **MACH A** or **MACH B**, then **EFFECT**. Each machine can use any of 60 effects. Changing one keeps the other machine and the setup mixer intact.
+- The 300 runs at 48 kHz internally. Analog mode models its input and output filters. Stock uses 16-bit converter quantization and Modern keeps extra precision.
+
+### DAW tempo sync
+
+- All six models now have **Sync** below the Headroom meter. Pick a straight, triplet or dotted note. Sync starts off and the DAW project remembers the choice for each program.
+- On supported programs, Sync controls the device’s pre-delay or delay taps. Click a blue pre-delay control to change the note. For multi-tap delays, choose a reference tap to scale the pattern.
+- Other programs use a delay on the wet input. The dry signal stays in place. **LIMIT** marks a timing limit and **+** indicates additional wet-input delay. Turning Sync off restores the manual setting.
+
+### Controllers and recall
+
+- The 224, 480 and 300 share a LARC layout. On the 480 and 300, use **STO** and **REG** to save and recall settings in your project. The 480 stores the selected machine. The 300 stores the entire setup, including both machines and the mixer.
+- **224** — Choose **8.1A** or **8.21** beside the LARC title. The project remembers the firmware and keeps edits separate for each version. Dark Chamber, Inverse Room, Rich Plate and Rich Split select 8.21 automatically. Switching back to 8.1A from one of these programs loads Concert Hall.
+- **70** — Firmware and Controller now sit next to the model name. The front panel and MRC both support synced pre-delay.
+- **480** — Reduced processor load while the emulated host waits for work.
+
 ## 1.1.0 · 2026-12-13
 
 Changes since [1.0.38](https://github.com/wwolandaz/relex/releases/tag/v1.0.38) for AU and VST3.

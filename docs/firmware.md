@@ -10,7 +10,7 @@ Relex checks the size and CRC32 of each image. Source filenames and archive subf
 - macOS uses `~/Library/Application Support/Relex/Firmware`
 - Windows uses `%APPDATA%\Relex\Firmware`
 
-For manual setup, create the subfolder shown under each set and use the canonical filenames from the table. Install one complete revision for the 224XL and select the matching PCM70 revision if you have V2 or V3 firmware.
+For manual setup, create the subfolder shown under each set and use the canonical filenames from the table. For the 224XL, install either complete set or both. Use **Firmware** beside **224 LARC** to switch versions. On the PCM70, choose V2 or V3 to match your images.
 
 The PCM70 MRC images are optional. Use **Front Panel** mode with the instrument ROMs alone. The 480L uses the four Host ROMs listed below.
 
@@ -112,3 +112,12 @@ Place under `480L/`.
 | `480L_ROM2` | 131072 | `7AB1BAB3` |
 | `480L_ROM3` | 131072 | `F56458B3` |
 | `480L_ROM4` | 131072 | `80B53659` |
+
+## Model 300 V3.5L
+
+Place both chips under `Model300/`. The importer checks SHA-256 as well as size and CRC32. The V3.00 images in some archives belong to a separate firmware revision.
+
+| Filename | Bytes | CRC32 |
+| --- | ---: | --- |
+| `M300_U23_35L.bin` | 131072 | `23001ABF` |
+| `M300_U22_35L.bin` | 131072 | `2669F3D4` |
