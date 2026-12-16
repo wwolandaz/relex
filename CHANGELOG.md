@@ -1,5 +1,25 @@
 # Relex changelog
 
+## 1.3.9 · 2026-12-16
+
+Changes since [1.3.3](https://github.com/wwolandaz/relex/releases/tag/v1.3.3) for AU and VST3.
+
+### Duck and Comp
+
+All six models now have an outer ring around **Output Trim**. Turn it left to duck the wet returns, right to compress them, or double-click to turn dynamics off. The inner knob still sets Output Trim.
+
+- **Duck** follows the dry input. The ring sets the maximum reduction in dB. Enable **M/S** to reduce only the Mid component of each wet stereo pair while keeping the Side level intact.
+- **Comp** follows the wet returns. The ring sets the ratio. **Auto Gain** starts on and restores up to 12 dB of average level lost to compression. Switch it off to hear the compressor without makeup gain.
+- **EXT** lets either mode follow a mono or stereo sidechain from your DAW. Route a signal to the sidechain input before enabling EXT.
+- Duck and Comp remember separate threshold, attack and release settings. Projects and **Save as Default** keep dynamics settings for each model. The dry signal and reported plug-in latency stay unchanged.
+
+### Editing and playback
+
+- Click a knob or fader value to type a setting. Press Enter to apply it or Escape to cancel. Decimal points and commas both work. Synced pre-delay controls still select a note division.
+- The 200 accepts the units shown on its displays. The 70 accepts numeric edits on the MRC and in editable numeric fields on its front panel.
+- Improved control timing on the 300 and 480. Turning Sync off now restores the latest manual edit, even with audio blocks still queued.
+- Improved recovery from late host callbacks at 48 kHz with 128- and 256-sample buffers on macOS.
+
 ## 1.3.3 · 2026-12-15
 
 Changes since [1.1.0](https://github.com/wwolandaz/relex/releases/tag/v1.1.0) for AU and VST3.
