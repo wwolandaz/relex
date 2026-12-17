@@ -1,5 +1,10 @@
 # Relex changelog
 
+## 1.3.10 · 2026-12-17
+
+- Fixed Windows VST3 editor flicker reported in Fender Studio Pro 8.2. The editor now keeps the last complete frame visible during redraws and supplies that frame when the host requests a snapshot.
+- Audio processing, latency and saved settings are unchanged. macOS AU and VST3 remain at [1.3.9](https://github.com/wwolandaz/relex/releases/tag/v1.3.9).
+
 ## 1.3.9 · 2026-12-16
 
 Changes since [1.3.3](https://github.com/wwolandaz/relex/releases/tag/v1.3.3) for AU and VST3.

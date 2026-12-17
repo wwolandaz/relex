@@ -2,16 +2,20 @@
 
 Relex brings six classic digital effects processors into one plug-in. Select 224, 200, 60, 70, 480, or 300 in the editor.
 
-## Download Relex 1.3.9
+## Download Relex
 
-| Platform | Plug-in formats | Download |
-| --- | --- | --- |
-| macOS 11 or later, Apple Silicon and Intel | AU and VST3 | [Download for macOS (.pkg)](https://github.com/wwolandaz/relex/releases/download/v1.3.9/Relex-1.3.9-macOS-AU-VST3.pkg) |
-| Windows x64 | VST3 | [ZIP](https://github.com/wwolandaz/relex/releases/download/v1.3.9/Relex-1.3.9-Windows-x64-VST3.zip) · [Installer (.exe)](https://github.com/wwolandaz/relex/releases/download/v1.3.9/Relex-1.3.9-Windows-x64-VST3-Setup.exe) |
+| Platform | Plug-in formats | Download | Release notes and SHA-256 |
+| --- | --- | --- | --- |
+| macOS 11 or later, Apple Silicon and Intel | AU and VST3 | [Download for macOS (.pkg)](https://github.com/wwolandaz/relex/releases/download/v1.3.9/Relex-1.3.9-macOS-AU-VST3.pkg) | [1.3.9](https://github.com/wwolandaz/relex/releases/tag/v1.3.9) |
+| Windows x64 | VST3 | [ZIP](https://github.com/wwolandaz/relex/releases/download/v1.3.10/Relex-1.3.10-Windows-x64-VST3.zip) · [Installer (.exe)](https://github.com/wwolandaz/relex/releases/download/v1.3.10/Relex-1.3.10-Windows-x64-VST3-Setup.exe) | [1.3.10](https://github.com/wwolandaz/relex/releases/tag/v1.3.10) |
 
 **Windows ZIP** — Close your DAW, extract the archive and copy the entire `Relex.vst3` folder to `C:\Program Files\Common Files\VST3\`. Reopen your DAW and rescan VST3 plug-ins if needed.
 
-The macOS installer is signed with Developer ID and notarized by Apple. The Windows builds are unsigned. [Release notes and SHA-256 checksums](https://github.com/wwolandaz/relex/releases/tag/v1.3.9)
+The macOS installer is signed with Developer ID and notarized by Apple. The Windows builds are unsigned.
+
+## New in 1.3.10 for Windows
+
+Fixed the VST3 editor flicker reported in Fender Studio Pro 8.2. Audio processing and saved settings are unchanged.
 
 ## New in 1.3.9
 
