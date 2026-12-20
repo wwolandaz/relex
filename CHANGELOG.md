@@ -1,5 +1,22 @@
 # Relex changelog
 
+## 1.4.9 · 2026-12-20
+
+### PCM80
+
+- Select **80** and import your own PCM80 V1.10 image. The four program banks contain 200 factory programs. Choose one from the menu to load it immediately, or browse with **SELECT** and confirm the flashing **Load** button.
+- **ADJUST** shows the selected program’s parameter, range and value. Drag, scroll or click the value to type. Use **Compare** to hear the factory settings. Each plug-in instance has 50 registers for edited programs.
+- Sync delays and pre-delay to the DAW. Choose **1/4** to follow the host beat. On the Tempo Rate page, **ADJUST** changes the note division. Projects and registers remember the division and reference tap.
+- The delay memory holds four million words. Turning **ADJUST** on the factory Chorus+Rvb programs P0 0.0–0.4 preserves their modulation and delay tails. Some other edits reload the program and restart the tail.
+- **RoughIdle FX** and **2WayStreet** respond to the input level. Try them on sustained audio above the trigger threshold.
+
+### Other changes
+
+- Click the **Dry/Wet** label to lock the mix across models. Click again to return to each model’s own setting. The project remembers the lock.
+- **PCM70** now applies the program’s MIX and FX ADJ output settings and keeps audio resets aligned to the processing frame. Check the wet level when reopening older sessions.
+- **300** Hall programs with Spin and Wander at zero now settle to the same sound after a live Size change as when recalled with that Size.
+- **Audio Unit** preserves the first transient in offline renders after switching away from a PCM80 program with synced pre-delay.
+
 ## 1.3.10 · 2026-12-17
 
 - Fixed Windows VST3 editor flicker reported in Fender Studio Pro 8.2. The editor now keeps the last complete frame visible during redraws and supplies that frame when the host requests a snapshot.

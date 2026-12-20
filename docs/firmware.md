@@ -121,3 +121,13 @@ Place both chips under `Model300/`. The importer checks SHA-256 as well as size 
 | --- | ---: | --- |
 | `M300_U23_35L.bin` | 131072 | `23001ABF` |
 | `M300_U22_35L.bin` | 131072 | `2669F3D4` |
+
+## PCM80 V1.10
+
+Select **80** and import the folder or ZIP containing the full 256 KiB image. For manual setup, place the file under `PCM80/`. Relex verifies the SHA-256 hash in addition to size and CRC32.
+
+| Filename | Bytes | CRC32 |
+| --- | ---: | --- |
+| `PCM80_110.bin` | 262144 | `427080FE` |
+
+SHA-256 is `1a39088e79269e770d666ae1a001393d568f8c0d3b01bc1d0414470a695f3d92`.
