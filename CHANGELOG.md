@@ -1,5 +1,10 @@
 # Relex changelog
 
+## 1.4.10 · 2026-12-24 · macOS
+
+- Fixed an Audio Unit latency reporting issue when switching models. If the DAW restarted audio processing while a model was loading, the whole signal, including Dry, could play late. Relex now reports the new latency when processing resumes. The processing buffer and the sound of each model are unchanged.
+- The installer includes AU and VST3. Windows VST3 remains at [1.4.9](https://github.com/wwolandaz/relex/releases/tag/v1.4.9).
+
 ## 1.4.9 · 2026-12-20
 
 ### PCM80

@@ -6,12 +6,16 @@ Relex brings seven classic digital effects processors into one plug-in. Select 2
 
 | Platform | Plug-in formats | Download | Release notes and SHA-256 |
 | --- | --- | --- | --- |
-| macOS 11 or later, Apple Silicon and Intel | AU and VST3 | [Download for macOS (.pkg)](https://github.com/wwolandaz/relex/releases/download/v1.4.9/Relex-1.4.9-macOS-AU-VST3.pkg) | [1.4.9](https://github.com/wwolandaz/relex/releases/tag/v1.4.9) |
+| macOS 11 or later, Apple Silicon and Intel | AU and VST3 | [Download for macOS (.pkg)](https://github.com/wwolandaz/relex/releases/download/v1.4.10/Relex-1.4.10-macOS-AU-VST3.pkg) | [1.4.10](https://github.com/wwolandaz/relex/releases/tag/v1.4.10) |
 | Windows x64 | VST3 | [ZIP](https://github.com/wwolandaz/relex/releases/download/v1.4.9/Relex-1.4.9-Windows-x64-VST3.zip) · [Installer (.exe)](https://github.com/wwolandaz/relex/releases/download/v1.4.9/Relex-1.4.9-Windows-x64-VST3-Setup.exe) | [1.4.9](https://github.com/wwolandaz/relex/releases/tag/v1.4.9) |
 
 **Windows ZIP** — Close your DAW, extract the archive and copy the entire `Relex.vst3` folder to `C:\Program Files\Common Files\VST3\`. Reopen your DAW and rescan VST3 plug-ins if needed.
 
 The macOS installer is signed with Developer ID and notarized by Apple. The Windows builds are unsigned.
+
+## New in 1.4.10 for macOS
+
+Fixed an Audio Unit latency reporting issue when switching models. If the DAW restarted audio processing while a model was loading, the whole signal, including Dry, could play late. Relex now reports the new latency when processing resumes.
 
 ## New in 1.4.9
 
