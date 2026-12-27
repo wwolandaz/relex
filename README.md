@@ -2,6 +2,8 @@
 
 Relex brings seven classic digital effects processors into one plug-in. Select 224, 200, 60, 70, 480, 300, or 80 in the editor.
 
+[Looking for Lexodrom?](#lexodrom)
+
 ## Download Relex
 
 | Platform | Plug-in formats | Download | Release notes and SHA-256 |
@@ -12,6 +14,21 @@ Relex brings seven classic digital effects processors into one plug-in. Select 2
 **Windows ZIP** — Close your DAW, extract the archive and copy the entire `Relex.vst3` folder to `C:\Program Files\Common Files\VST3\`. Reopen your DAW and rescan VST3 plug-ins if needed.
 
 The macOS installer is signed with Developer ID and notarized by Apple. The Windows builds are unsigned.
+
+## Lexodrom
+
+Lexodrom is a separate stereo reverb and delay plug-in. Its native C++ engine runs without a firmware import. Browse 299 presets in one searchable list, with 13 from the 224X, 59 from the PCM70, 126 from the 480L and 101 from the 300L.
+
+Use the fader pages to edit the selected preset. Click a value to type it, sync supported delays to the host tempo, and watch the reflection and decay display update. The output strip includes headroom metering, ducking and compression. Choose Live, High or Studio resampling to balance latency and quality.
+
+| Platform | Formats | Download |
+| --- | --- | --- |
+| macOS 13 or later, Apple Silicon | AU and VST3 | [Installer (.pkg)](https://github.com/wwolandaz/relex/releases/download/lexodrom-v0.1.16/Lexodrom-0.1.16-macOS-AU-VST3.pkg) |
+| Windows x64 | VST3 | [Installer (.exe)](https://github.com/wwolandaz/relex/releases/download/lexodrom-v0.1.16/Lexodrom-0.1.16-Windows-x64-VST3-Setup.exe) · [ZIP](https://github.com/wwolandaz/relex/releases/download/lexodrom-v0.1.16/Lexodrom-0.1.16-Windows-x64-VST3.zip) |
+
+[Lexodrom 0.1.16 release notes and checksums](https://github.com/wwolandaz/relex/releases/tag/lexodrom-v0.1.16)
+
+Close your DAW before installing. Lexodrom and Relex can be installed side by side. The macOS package is signed with Developer ID and notarized by Apple. The Windows builds are unsigned. The graphical editor on Windows uses Microsoft Edge WebView2 Runtime. For manual installation, extract the entire `Lexodrom.vst3` folder to `C:\Program Files\Common Files\VST3\`.
 
 ## New in 1.4.10 for macOS
 
@@ -25,7 +42,7 @@ Click **Dry/Wet** to keep the mix fixed when switching models. This release also
 
 [Read the full changelog](CHANGELOG.md)
 
-## First launch
+## First launch of Relex
 
 Firmware images are not included. Use your own ROMs. Close your DAW before installing, then open Relex on a track and select a model.
 
