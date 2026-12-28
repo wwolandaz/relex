@@ -1,5 +1,17 @@
 # Relex changelog
 
+## 1.4.15 · 2026-12-28
+
+### 300 and 480 LARC
+
+- Drag a fader, scroll over it or type a step number to see the parameter name and value on the LARC display. The program and page reappear when you finish editing.
+- The display uses your firmware’s scales for supported parameters, including decay time, frequency, delay, gain, pitch and compression ratios. In Large Hall, Bass Mult step 5 shows **1.2×** the midrange decay time.
+- Linked Spread and echo routing reflect the current settings. On the 300, the display also shows levels and mix settings for both machines.
+
+### Logic Pro and Audio Unit
+
+- Fixed a problem that could hide all six faders on the 300 and 480 after an update. The Audio Unit now loads its editor and audio engine from the same binary.
+
 ## 1.4.10 · 2026-12-24 · macOS
 
 - Fixed an Audio Unit latency reporting issue when switching models. If the DAW restarted audio processing while a model was loading, the whole signal, including Dry, could play late. Relex now reports the new latency when processing resumes. The processing buffer and the sound of each model are unchanged.
