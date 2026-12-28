@@ -29,10 +29,10 @@ Click a fader value to type a time, frequency or level. Synced predelay appears 
 
 | Platform | Formats | Download |
 | --- | --- | --- |
-| macOS 13 or later, Apple Silicon | AU and VST3 | [Installer (.pkg)](https://github.com/wwolandaz/relex/releases/download/lexodrom-v0.1.20/Lexodrom-0.1.20-macOS-AU-VST3.pkg) |
-| Windows x64 | VST3 | [Installer (.exe)](https://github.com/wwolandaz/relex/releases/download/lexodrom-v0.1.20/Lexodrom-0.1.20-Windows-x64-VST3-Setup.exe) · [ZIP](https://github.com/wwolandaz/relex/releases/download/lexodrom-v0.1.20/Lexodrom-0.1.20-Windows-x64-VST3.zip) |
+| macOS 13 or later, Apple Silicon | AU and VST3 | [Installer (.pkg)](https://github.com/wwolandaz/relex/releases/download/lexodrom-v0.1.21/Lexodrom-0.1.21-macOS-AU-VST3.pkg) |
+| Windows x64 | VST3 | [Installer (.exe)](https://github.com/wwolandaz/relex/releases/download/lexodrom-v0.1.21/Lexodrom-0.1.21-Windows-x64-VST3-Setup.exe) · [ZIP](https://github.com/wwolandaz/relex/releases/download/lexodrom-v0.1.21/Lexodrom-0.1.21-Windows-x64-VST3.zip) |
 
-[Lexodrom 0.1.20 release notes and checksums](https://github.com/wwolandaz/relex/releases/tag/lexodrom-v0.1.20) · [GPL-3.0-only source](https://github.com/wwolandaz/Lexodrom/tree/v0.1.20)
+[Lexodrom 0.1.21 release notes and checksums](https://github.com/wwolandaz/relex/releases/tag/lexodrom-v0.1.21) · [GPL-3.0-only source](https://github.com/wwolandaz/Lexodrom/tree/v0.1.21)
 
 Close your DAW before installing. Lexodrom and Relex can be installed side by side. The macOS package is signed with Developer ID and notarized by Apple. The Windows builds are unsigned. Both platforms use the same native editor. Windows no longer needs WebView2. For manual installation, extract the entire `Lexodrom.vst3` folder to `C:\Program Files\Common Files\VST3\`.
 
