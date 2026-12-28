@@ -19,16 +19,16 @@ The macOS installer is signed with Developer ID and notarized by Apple. The Wind
 
 Lexodrom is a separate stereo reverb and delay plug-in. Its native C++ engine runs without a firmware import. Browse 299 presets in one searchable list, with 13 from the 224X, 59 from the PCM70, 126 from the 480L and 101 from the 300L.
 
-Use the fader pages to edit the selected preset. Click a value to type it, sync supported delays to the host tempo, and watch the reflection and decay display update. The output strip includes headroom metering, ducking and compression. Choose Live, High or Studio resampling to balance latency and quality.
+Click a fader value to type a time, frequency or level. Synced predelay appears in amber. Moving that fader turns Sync off and continues from the displayed position. The output strip includes headroom metering, ducking and compression. Choose Live, High or Studio resampling to balance latency and quality.
 
 | Platform | Formats | Download |
 | --- | --- | --- |
-| macOS 13 or later, Apple Silicon | AU and VST3 | [Installer (.pkg)](https://github.com/wwolandaz/relex/releases/download/lexodrom-v0.1.16/Lexodrom-0.1.16-macOS-AU-VST3.pkg) |
-| Windows x64 | VST3 | [Installer (.exe)](https://github.com/wwolandaz/relex/releases/download/lexodrom-v0.1.16/Lexodrom-0.1.16-Windows-x64-VST3-Setup.exe) · [ZIP](https://github.com/wwolandaz/relex/releases/download/lexodrom-v0.1.16/Lexodrom-0.1.16-Windows-x64-VST3.zip) |
+| macOS 13 or later, Apple Silicon | AU and VST3 | [Installer (.pkg)](https://github.com/wwolandaz/relex/releases/download/lexodrom-v0.1.20/Lexodrom-0.1.20-macOS-AU-VST3.pkg) |
+| Windows x64 | VST3 | [Installer (.exe)](https://github.com/wwolandaz/relex/releases/download/lexodrom-v0.1.20/Lexodrom-0.1.20-Windows-x64-VST3-Setup.exe) · [ZIP](https://github.com/wwolandaz/relex/releases/download/lexodrom-v0.1.20/Lexodrom-0.1.20-Windows-x64-VST3.zip) |
 
-[Lexodrom 0.1.16 release notes and checksums](https://github.com/wwolandaz/relex/releases/tag/lexodrom-v0.1.16)
+[Lexodrom 0.1.20 release notes and checksums](https://github.com/wwolandaz/relex/releases/tag/lexodrom-v0.1.20) · [GPL-3.0-only source](https://github.com/wwolandaz/Lexodrom/tree/v0.1.20)
 
-Close your DAW before installing. Lexodrom and Relex can be installed side by side. The macOS package is signed with Developer ID and notarized by Apple. The Windows builds are unsigned. The graphical editor on Windows uses Microsoft Edge WebView2 Runtime. For manual installation, extract the entire `Lexodrom.vst3` folder to `C:\Program Files\Common Files\VST3\`.
+Close your DAW before installing. Lexodrom and Relex can be installed side by side. The macOS package is signed with Developer ID and notarized by Apple. The Windows builds are unsigned. Both platforms use the same native editor. Windows no longer needs WebView2. For manual installation, extract the entire `Lexodrom.vst3` folder to `C:\Program Files\Common Files\VST3\`.
 
 ## New in 1.4.10 for macOS
 
