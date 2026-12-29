@@ -1,5 +1,18 @@
 # Relex changelog
 
+## 1.4.16 · 2026-12-29
+
+### Playback in REAPER and other hosts
+
+- Fixed a CPU spike that could briefly freeze playback on the **480**, **70** and **80**. When the host restarts processing with the same program and audio settings, AU and VST3 now clear the audio buffers and reuse the loaded program. Offline renders still start from a fresh load.
+- Thanks to [@simonemt](https://github.com/simonemt) for [reporting the freeze in REAPER](https://github.com/wwolandaz/relex/issues/2) and identifying the three affected models.
+
+### Controls
+
+- The arrows beside **Preset** load the previous or next entry, wrapping at either end of the list. Click the name to open the full menu.
+- Hover over a LARC or MRC fader to highlight it and adjust it with the mouse wheel. The 480 follows the selected machine.
+- Hold **Shift** while dragging **Dry/Wet** or using the wheel for 0.1 percentage point steps. You can press or release Shift during a drag.
+
 ## 1.4.15 · 2026-12-28
 
 ### 300 and 480 LARC

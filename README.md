@@ -8,16 +8,16 @@ Relex brings seven classic digital effects processors into one plug-in. Select 2
 
 | Platform | Plug-in formats | Download | Release notes and SHA-256 |
 | --- | --- | --- | --- |
-| macOS 11 or later, Apple Silicon and Intel | AU and VST3 | [Download for macOS (.pkg)](https://github.com/wwolandaz/relex/releases/download/v1.4.15/Relex-1.4.15-macOS-AU-VST3.pkg) | [1.4.15](https://github.com/wwolandaz/relex/releases/tag/v1.4.15) |
-| Windows x64 | VST3 | [ZIP](https://github.com/wwolandaz/relex/releases/download/v1.4.15/Relex-1.4.15-Windows-x64-VST3.zip) · [Installer (.exe)](https://github.com/wwolandaz/relex/releases/download/v1.4.15/Relex-1.4.15-Windows-x64-VST3-Setup.exe) | [1.4.15](https://github.com/wwolandaz/relex/releases/tag/v1.4.15) |
+| macOS 11 or later, Apple Silicon and Intel | AU and VST3 | [Download for macOS (.pkg)](https://github.com/wwolandaz/relex/releases/download/v1.4.16/Relex-1.4.16-macOS-AU-VST3.pkg) | [1.4.16](https://github.com/wwolandaz/relex/releases/tag/v1.4.16) |
+| Windows x64 | VST3 | [ZIP](https://github.com/wwolandaz/relex/releases/download/v1.4.16/Relex-1.4.16-Windows-x64-VST3.zip) · [Installer (.exe)](https://github.com/wwolandaz/relex/releases/download/v1.4.16/Relex-1.4.16-Windows-x64-VST3-Setup.exe) | [1.4.16](https://github.com/wwolandaz/relex/releases/tag/v1.4.16) |
 
 **Windows ZIP** — Close your DAW, extract the archive and copy the entire `Relex.vst3` folder to `C:\Program Files\Common Files\VST3\`. Reopen your DAW and rescan VST3 plug-ins if needed.
 
 The macOS installer is signed with Developer ID and notarized by Apple. The Windows builds are unsigned.
 
-## New in Relex 1.4.15
+## New in Relex 1.4.16
 
-Move a fader on the **300** or **480** to see its name and value on the LARC display. For example, Bass Mult step 5 in Large Hall shows **1.2×**. The Mac Audio Unit also fixes missing LARC faders after an update in Logic Pro.
+The **480**, **70** and **80** now resume playback faster when a DAW restarts processing. This fixes a freeze reported in REAPER. Use the arrows beside **Preset** to step through programs, scroll over a fader to adjust it, or hold **Shift** for finer **Dry/Wet** control.
 
 [Read the Relex changelog](CHANGELOG.md)
 
